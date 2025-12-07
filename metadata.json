@@ -1,0 +1,5 @@
+{
+  "name": "Vision AI - Analisador de Imagens",
+  "description": "Uma aplicação web moderna que permite aos usuários fazer upload de imagens e analisá-las usando a Inteligência Artificial do Google Gemini. Recursos incluem descrição de cenas, extração de texto (OCR) e perguntas personalizadas.",
+  "requestFramePermissions": []
+}
